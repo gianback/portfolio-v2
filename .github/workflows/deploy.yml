@@ -29,7 +29,7 @@ jobs:
             - name: Build
               run: pnpm run build
               env:
-                  API_URL_CONTACT: ${{ secrets.API_URL_CONTACT }}
+                  PUBLIC_API_URL_CONTACT: ${{ secrets.PUBLIC_API_URL_CONTACT }}
                   TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
 
             - name: Setup AWS credentials
