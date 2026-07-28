@@ -11,7 +11,7 @@ export default defineConfig({
 
   env: {
     schema: {
-      API_URL_CONTACT: envField.string({
+      PUBLIC_API_URL_CONTACT: envField.string({
         access: "public",
         context: "client",
         optional: true,
