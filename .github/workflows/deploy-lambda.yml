@@ -1,0 +1,31 @@
+name: Deploy Lambda
+
+on:
+    push:
+        branches: [main]
+        paths:
+            - 'lambda/**'
+
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+        environment: production
+        steps:
+            - uses: actions/checkout@v6
+              name: Setup Node
+            - uses: actions/setup-node@v6
+              with:
+                  node-version: 20
+                  cache: 'npm'
+            - uses: aws-actions/configure-aws-credentials@v4
+              with:
+                  aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+                  aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+                  aws-region: us-east-1
+            - name: Deploy Lambda
+              run: |
+                  cd lambda
+                  npm install --omit=dev
+                  zip -r lambda.zip .
+                  aws lambda update-function-code --function-name contact-portfolio-v2 --zip-file fileb://lambda.zip
+            

@@ -1,0 +1,7 @@
+{
+  "name": "contact-lambda",
+  "type": "module",
+  "dependencies": {
+    "resend": "^3.0.0"
+  }
+}
