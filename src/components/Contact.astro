@@ -86,8 +86,9 @@ import Button from "./button.astro";
     try {
       $submitBtn.disabled = true;
       $spinner.classList.remove("hidden");
-      const response = await fetch("/api/form", {
+      const response = await fetch(`${import.meta.env.API_URL_CONTACT}/contact`, {
         method: "POST",
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),
       });
 

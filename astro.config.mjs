@@ -9,25 +9,15 @@ export default defineConfig({
     enabled: false,
   },
 
-  // env: {
-  //   schema: {
-  //     GOOGLE_PRIVATE_KEY: envField.string({
-  //       access: "public",
-  //       context: "server",
-  //       optional: true,
-  //     }),
-  //     GOOGLE_CLIENT_EMAIL: envField.string({
-  //       access: "public",
-  //       context: "server",
-  //       optional: true,
-  //     }),
-  //     SPREADSHEET_ID: envField.string({
-  //       access: "public",
-  //       context: "server",
-  //       optional: true,
-  //     }),
-  //   },
-  // },
+  env: {
+    schema: {
+      API_URL_CONTACT: envField.string({
+        access: "public",
+        context: "client",
+        optional: true,
+      }),
+    },
+  },
 
   vite: {
     plugins: [tailwindcss()]  
