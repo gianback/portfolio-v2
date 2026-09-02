@@ -1,5 +1,8 @@
 # build output
 dist/
+.agents/
+
+.impeccable/
 
 # generated types
 .astro/

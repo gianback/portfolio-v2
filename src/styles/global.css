@@ -104,6 +104,7 @@ textarea:focus-visible {
   font-weight: 700;
   text-decoration: none;
   text-transform: uppercase;
+  transition: color 220ms var(--ease);
 }
 
 .index-nav nav a:hover {
@@ -114,7 +115,7 @@ textarea:focus-visible {
   color: var(--blue);
 }
 
-.index-nav nav a.is-active::after {
+.index-nav nav a::after {
   position: absolute;
   right: -1rem;
   bottom: 0.15rem;
@@ -122,6 +123,14 @@ textarea:focus-visible {
   height: 2px;
   content: "";
   background: var(--blue);
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 320ms var(--ease);
+}
+
+.index-nav nav a.is-active::after {
+  transform: scaleX(1);
+  transform-origin: left center;
 }
 
 .index-nav p {
@@ -171,7 +180,7 @@ textarea:focus-visible {
 
 .catalog-hero__profile {
   align-self: center;
-  max-width: 23rem;
+  max-width: 30rem;
   padding: 2rem 0 2rem 2rem;
   border-left: 1px solid var(--ink);
 }
