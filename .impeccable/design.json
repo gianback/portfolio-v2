@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-01T00:00:00-05:00",
+  "title": "Design System: Typographic Index Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "warm-paper": { "role": "neutral", "displayName": "Warm Paper", "canonical": "#f7f6f1", "tonalRamp": ["#26251f", "#47463e", "#69685f", "#8d8b82", "#b1afa6", "#d4d2ca", "#e9e7e0", "#f7f6f1"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#111111", "tonalRamp": ["#111111", "#303030", "#505050", "#717171", "#939393", "#b6b6b6", "#dadada", "#f2f2f2"] },
+      "technical-blue": { "role": "primary", "displayName": "Technical Blue", "canonical": "#2358ff", "tonalRamp": ["#07153e", "#0d2875", "#133bab", "#194de1", "#416dff", "#7895ff", "#b0bdff", "#e7ecff"] },
+      "blue-wash": { "role": "primary", "displayName": "Blue Wash", "canonical": "#e7ecff", "tonalRamp": ["#07153e", "#0d2875", "#133bab", "#194de1", "#416dff", "#7895ff", "#b0bdff", "#e7ecff"] },
+      "editorial-line": { "role": "neutral", "displayName": "Editorial Line", "canonical": "#c9c8c1", "tonalRamp": ["#25241f", "#46453f", "#686761", "#8b8a83", "#aeada6", "#c9c8c1", "#dfded8", "#f3f2ed"] },
+      "muted-ink": { "role": "neutral", "displayName": "Muted Ink", "canonical": "#65645f", "tonalRamp": ["#20201d", "#3b3a36", "#565550", "#716f69", "#918f88", "#b2b0a9", "#d4d2cb", "#f3f2ed"] },
+      "white": { "role": "neutral", "displayName": "White Plate", "canonical": "#ffffff", "tonalRamp": ["#262626", "#494949", "#6d6d6d", "#929292", "#b8b8b8", "#d8d8d8", "#eeeeee", "#ffffff"] },
+      "plate-placeholder": { "role": "neutral", "displayName": "Plate Placeholder", "canonical": "#deddd7", "tonalRamp": ["#272622", "#4b4a44", "#6f6e67", "#94928b", "#b9b7b0", "#d2d0c9", "#e5e3dd", "#f5f4ef"] },
+      "inverse-muted": { "role": "neutral", "displayName": "Inverse Muted", "canonical": "#b8b8b2", "tonalRamp": ["#22221f", "#42423e", "#62625d", "#83837d", "#a5a59f", "#c5c5bf", "#deded9", "#f4f4ef"] },
+      "inverse-label": { "role": "neutral", "displayName": "Inverse Label", "canonical": "#d1d1cc", "tonalRamp": ["#242421", "#464642", "#696965", "#8d8d88", "#b1b1ac", "#cecec9", "#e3e3de", "#f5f5f0"] },
+      "inverse-line": { "role": "neutral", "displayName": "Inverse Line", "canonical": "#4b4b48", "tonalRamp": ["#1c1c1a", "#363633", "#50504d", "#6c6c68", "#8b8b86", "#adada7", "#d0d0ca", "#f1f1ec"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Identity Display", "purpose": "Gian's name in the portrait-free hero." },
+      "headline": { "displayName": "Section Headline", "purpose": "Major index sections." },
+      "title": { "displayName": "Catalog Title", "purpose": "Project names in the unified Projects sequence." },
+      "body": { "displayName": "Editorial Body", "purpose": "Compact descriptions with generous leading." },
+      "label": { "displayName": "Index Label", "purpose": "Uppercase navigation, metadata, fields, and technology labels." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "editorial-ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Hero rule and controls." },
+      { "name": "control-transition", "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Button color and background changes." },
+      { "name": "hero-rule", "value": "900ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both", "purpose": "Reveals the single blue editorial rule from the left." },
+      { "name": "reduced-motion", "value": "0.01ms; 1 iteration; scroll-behavior: auto", "purpose": "Collapses animation and transition duration when reduced motion is requested." }
+    ],
+    "breakpoints": [
+      { "name": "mobile-index", "value": "900px" },
+      { "name": "compact-mobile", "value": "600px" },
+      { "name": "minimum-viewport", "value": "320px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Command",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square technical-blue action used for primary navigation and project commands.",
+      "html": "<button class=\"ds-command-primary\">VER TRABAJO</button>",
+      "css": ".ds-command-primary { min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; padding: 0 1rem; border: 1px solid var(--blue, #2358ff); border-radius: 0; color: var(--white, #fff); background: var(--blue, #2358ff); font-family: Poppins, sans-serif; font-size: .78rem; font-weight: 700; cursor: pointer; transition: color 180ms cubic-bezier(.16,1,.3,1), background 180ms cubic-bezier(.16,1,.3,1); } .ds-command-primary:hover { color: var(--blue, #2358ff); background: transparent; } .ds-command-primary:focus-visible { outline: 3px solid var(--blue, #2358ff); outline-offset: 3px; } .ds-command-primary:disabled { cursor: wait; opacity: .55; }"
+    },
+    {
+      "name": "Secondary Command",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Transparent ink command that inverts on hover.",
+      "html": "<button class=\"ds-command-secondary\">CONTACTO</button>",
+      "css": ".ds-command-secondary { min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; padding: 0 1rem; border: 1px solid var(--ink, #111); border-radius: 0; color: var(--ink, #111); background: transparent; font-family: Poppins, sans-serif; font-size: .78rem; font-weight: 700; cursor: pointer; transition: color 180ms cubic-bezier(.16,1,.3,1), background 180ms cubic-bezier(.16,1,.3,1); } .ds-command-secondary:hover { color: var(--white, #fff); background: var(--ink, #111); } .ds-command-secondary:focus-visible { outline: 3px solid var(--blue, #2358ff); outline-offset: 3px; }"
+    },
+    {
+      "name": "Persistent Index",
+      "kind": "nav",
+      "description": "Fixed four-link index that becomes a bottom navigation at 900px; IntersectionObserver marks the current section in blue with aria-current=location.",
+      "html": "<nav class=\"ds-index\"><a class=\"ds-index-brand\" href=\"#hero\">GF.</a><a href=\"#hero\">PERFIL</a><a href=\"#projects\">PROYECTOS</a><a href=\"#techs\">TECNOLOGIAS</a><a href=\"#contact\">CONTACTO</a></nav>",
+      "css": ".ds-index { width: 10rem; min-height: 28rem; display: flex; flex-direction: column; gap: .5rem; padding: 2rem 1.5rem; border-right: 1px solid var(--ink, #111); background: var(--paper, #f7f6f1); font-family: Poppins, sans-serif; } .ds-index a { width: fit-content; padding-block: .25rem; color: var(--muted, #65645f); font-size: .76rem; font-weight: 700; text-decoration: none; } .ds-index .ds-index-brand { margin-bottom: auto; color: var(--blue, #2358ff); font-size: 2rem; font-weight: 900; } .ds-index a:hover { color: var(--blue, #2358ff); } .ds-index a:focus-visible { outline: 3px solid var(--blue, #2358ff); outline-offset: 3px; } @media (max-width: 900px) { .ds-index { width: 100%; min-height: 4rem; flex-direction: row; align-items: center; padding: 0 1rem; border-top: 1px solid var(--ink, #111); border-right: 0; } .ds-index .ds-index-brand { margin: 0 auto 0 0; font-size: 1.2rem; } .ds-index a { font-size: .56rem; } }"
+    },
+    {
+      "name": "Catalog Plate",
+      "kind": "card",
+      "description": "Square, ruled evidence row pairing a real project image with centered editorial copy.",
+      "html": "<article class=\"ds-plate\"><div class=\"ds-plate-media\"></div><div class=\"ds-plate-body\"><div class=\"ds-signal\"><span>PROYECTO</span><b>PLATAFORMA WEB</b></div><h3>Avax</h3><p>Plataforma privada para consultar catalogos, marcas, pedidos e informacion comercial.</p></div></article>",
+      "css": ".ds-plate { min-height: 24rem; display: grid; grid-template-columns: minmax(0,1.35fr) minmax(280px,.65fr); border-top: 1px solid var(--ink, #111); border-bottom: 1px solid var(--ink, #111); background: var(--paper, #f7f6f1); font-family: Poppins, sans-serif; } .ds-plate-media { min-height: 100%; overflow: hidden; } .ds-plate-media img { width: 100%; max-width: 700px; display: block; margin-inline: auto; object-fit: cover; } .ds-plate-body { display: flex; flex-direction: column; justify-content: center; padding: clamp(2rem,5vw,5rem); } .ds-signal { display: flex; justify-content: space-between; padding-bottom: .75rem; border-bottom: 1px solid var(--line, #c9c8c1); color: var(--muted, #65645f); font-size: .7rem; font-weight: 700; } .ds-signal b { color: var(--blue, #2358ff); } .ds-plate h3 { margin: 2rem 0 0; color: var(--ink, #111); font-size: clamp(2.2rem,4vw,4.5rem); line-height: .95; } .ds-plate p { max-width: 58ch; color: var(--muted, #65645f); font-size: .9rem; line-height: 1.75; } @media (max-width: 900px) { .ds-plate { grid-template-columns: 1fr; } .ds-plate-media { min-height: 0; aspect-ratio: 16/9; } }"
+    },
+    {
+      "name": "Rule Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Transparent contact field with an ink baseline and blue caret.",
+      "html": "<label class=\"ds-field\"><span>CORREO ELECTRONICO</span><input type=\"email\" /></label>",
+      "css": ".ds-field { display: grid; gap: .5rem; color: var(--ink, #111); font-family: Poppins, sans-serif; font-size: .7rem; font-weight: 700; } .ds-field input { width: 100%; padding: .85rem 0; border: 0; border-bottom: 1px solid var(--ink, #111); border-radius: 0; color: var(--ink, #111); background: transparent; font: inherit; caret-color: var(--blue, #2358ff); } .ds-field input:focus-visible { outline: 3px solid var(--blue, #2358ff); outline-offset: 3px; }"
+    },
+    {
+      "name": "Turnstile Unavailable",
+      "kind": "custom",
+      "description": "Visible semantic status shown when verification configuration is absent; submission remains disabled.",
+      "html": "<p class=\"ds-verification-unavailable\" role=\"status\">El formulario esta temporalmente fuera de servicio porque falta la configuracion de verificacion.</p>",
+      "css": ".ds-verification-unavailable { margin: 0; padding: 1rem; border: 1px solid var(--ink, #111); border-radius: 0; color: var(--muted, #65645f); background: transparent; font-family: Poppins, sans-serif; font-size: .75rem; line-height: 1.6; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Typographic Index",
+    "overview": "The portfolio behaves like a printed professional index translated directly to the browser. Warm paper, black ink, technical blue, oversized naming, strict rules, and real project imagery establish credibility without a portrait in the first viewport. Interface chrome recedes while identity, evidence, and the evaluation path stay unmistakable. This is an editorial portfolio, not the former war-room or dashboard visual language.\n\nThe sequence is fixed: Clientes satisfechos, technologies, then contact. Work appears in the implemented order Avax, Izaeda, Monarca, RPJ Group, and Door & Door. Panoramic catalog plates use fluid 3rem-to-6rem gaps and hairline rules for separation. Blue is the only active signal and the only animated editorial gesture.",
+    "keyCharacteristics": [
+      "Portrait-free first viewport led by Gian Franco Peralta Bravo's oversized name and promise.",
+      "Fixed vertical desktop index with four links that becomes a compact fixed bottom navigation.",
+      "Alternating image-and-copy catalog plates for one unified Projects sequence.",
+      "Flat square geometry, hairline rules, warm paper, white, black ink, and one technical blue.",
+      "A dark gridded technology inventory interrupting the light editorial sequence.",
+      "Spanish copy and truthful project evidence throughout."
+    ],
+    "rules": [
+      { "name": "The One Signal Rule", "body": "Technical blue is the only chromatic accent; do not add status colors, gradients, or decorative hues.", "section": "colors" },
+      { "name": "The Ink and Paper Rule", "body": "Change tonal bands only with content mode: warm paper for the primary index and contact, white for Projects, and ink for technologies.", "section": "colors" },
+      { "name": "The Naming Scale Rule", "body": "Gian's name must remain the largest typographic event; section and project titles descend clearly from it.", "section": "typography" },
+      { "name": "The Editorial Registers Rule", "body": "Use oversized naming, compact prose, and uppercase index labels. Avoid ornamental or intermediate marketing styles.", "section": "typography" },
+      { "name": "The Poppins Rule", "body": "Keep every register in Poppins; create contrast with size, weight, leading, case, and color rather than introducing another family.", "section": "typography" },
+      { "name": "The Evidence Path Rule", "body": "Preserve Projects (Avax -> Izaeda -> Monarca -> RPJ Group -> Door & Door) -> technologies -> contact.", "section": "layout" },
+      { "name": "The Alternating Plate Rule", "body": "Alternate media and copy wide; reset to image-first reading when stacked.", "section": "layout" },
+      { "name": "The Persistent Index Rule", "body": "Navigation stays fixed: vertical on desktop and compact along the bottom below 900px.", "section": "layout" },
+      { "name": "The Rule Before Shadow Rule", "body": "Use color fields, whitespace, and hairlines for hierarchy; never add elevation.", "section": "elevation" },
+      { "name": "The Square Geometry Rule", "body": "Border radius is zero everywhere. Do not introduce pills, soft cards, or rounded fields.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do keep the first viewport portrait-free and let Gian's full name lead.",
+      "Do use real project images as inspectable catalog plates in the documented five-project order.",
+      "Do preserve the fixed index, evidence sequence, responsive image-first stacking, and stable plate dimensions.",
+      "Do use blue consistently for action, focus, selection, caret, scrollbar, and the single editorial animation.",
+      "Do preserve reduced motion, semantic status, loading, success, error, and Turnstile-unavailable states.",
+      "Do retain Spanish product language and only documented project claims."
+    ],
+    "donts": [
+      "Don't restore portrait imagery, dashboard styling, a generic hero, or marketing-card composition.",
+      "Don't add rounded corners, shadows, gradients, glass effects, pills, or floating section cards.",
+      "Don't substitute generic or atmospheric imagery for real project evidence.",
+      "Don't add accent colors or animate beyond the rule, spinner, and restrained image inspection.",
+      "Don't remove the bottom mobile index or preserve alternation after plates stack.",
+      "Don't enable submission when Turnstile is unavailable or hide verification and network failures."
+    ]
+  }
+}

@@ -1,39 +1,55 @@
 ---
-const logos = [
-  "html.svg",
-  "css.svg",
-  "javascript.svg",
-  "astro.svg",
-  "typescript.svg",
-  "tailwindcss.svg",
-  "nextjs.svg",
-  "react.svg",
-  "svelte.svg",
-  "vuejs.svg",
-  "strapi.svg",
-  "nodejs.svg",
-  "express.svg",
-  "postgres.svg",
-  "prisma.svg",
+const technologies = [
+  { file: "html.svg", name: "HTML" },
+  { file: "css.svg", name: "CSS" },
+  { file: "javascript.svg", name: "JavaScript" },
+  { file: "typescript.svg", name: "TypeScript" },
+  { file: "python.svg", name: "Python" },
+  { file: "astro.svg", name: "Astro" },
+  { file: "nextjs.svg", name: "Next.js" },
+  { file: "nuxt.svg", name: "Nuxt" },
+  { file: "react.svg", name: "React" },
+  { file: "svelte.svg", name: "Svelte" },
+  { file: "vuejs.svg", name: "Vue.js" },
+  { file: "tailwindcss.svg", name: "Tailwind CSS" },
+  { file: "nestjs.svg", name: "NestJS" },
+  { file: "fastapi.svg", name: "FastAPI" },
+  { file: "nodejs.svg", name: "Node.js" },
+  { file: "express.svg", name: "Express" },
+  { file: "postgres.svg", name: "PostgreSQL" },
+  { file: "prisma.svg", name: "Prisma" },
+  { file: "supabase.svg", name: "Supabase" },
+  { file: "strapi.svg", name: "Strapi" },
+  { file: "cloudflare.svg", name: "Cloudflare" },
+  { file: "aws_light.svg", name: "AWS" },
 ];
 ---
 
-<section class="min-h-screen flex items-center">
-  <div class="container px-8 mx-auto">
-    <h2 class="text-white text-center font-bold text-4xl">Tecnologías</h2>
-    <ul class="grid grid-cols-4 place-items-center gap-12 mt-20">
+<section id="techs" class="section">
+  <div class="section__inner">
+    <div class="section__heading">
+      <h2>Tecnologías</h2>
+      <p>
+        Stack operativo para construir interfaces, APIs, persistencia,
+        integraciones y despliegues modernos.
+      </p>
+    </div>
+
+    <ul class="tech-grid">
       {
-        logos.map((logo) => (
-          <li>
-            <img
-              alt={`${logo.split(".svg")[0]}`}
-              src={`/tech-logos/${logo}`}
-              title={`${logo.split(".svg")[0]}`}
-              class="w-20 h-20 "
-              loading="lazy"
-            />
-          </li>
-        ))
+        technologies.map((technology) => {
+          return (
+            <li>
+              <img
+                alt=""
+                src={`/tech-logos/${technology.file}`}
+                title={technology.name}
+                decoding="async"
+              />
+              <span>{technology.name}</span>
+            </li>
+          );
+        })
       }
     </ul>
   </div>

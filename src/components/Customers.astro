@@ -1,82 +1,40 @@
 ---
-import Valkyria from "@assets/customers/valkyria.webp";
+import Avax from "@assets/customers/avax.webp";
+import Izaeda from "@assets/customers/izaeda.webp";
+import Monarca from "@assets/customers/monarca.webp";
+import RpjGroup from "@assets/customers/rpjgroup.webp";
 import Doorandoor from "@assets/customers/doorandoor.webp";
-
 import Button from "./button.astro";
+
+const projects = [
+  { name: "Avax", image: Avax, alt: "Panel de catálogo y pedidos de Avax", type: "Plataforma web", description: "Plataforma privada para consultar catálogos, marcas, pedidos e información comercial." },
+  { name: "Izaeda", image: Izaeda, alt: "Página principal del sitio de Izaeda", type: "Sitio corporativo", description: "Sitio corporativo orientado a presentar servicios de gestión y facilitar el contacto comercial.", url: "https://izaeda.com.pe/" },
+  { name: "Monarca", image: Monarca, alt: "Tienda online de Monarca Barber Shop", type: "Comercio electrónico", description: "Experiencia de comercio electrónico para explorar y comprar productos de barbería.", url: "https://barberiamonarca.com" },
+  { name: "RPJ Group", image: RpjGroup, alt: "Página principal del sitio de RPJ Group", type: "Sitio corporativo", description: "Sitio corporativo para presentar servicios de gestión integral de residuos y canales de contacto.", url: "https://rpjgroupsa.com.pe" },
+  { name: "Door & Door", image: Doorandoor, alt: "Formulario bilingüe de contacto de Door & Door", type: "Formulario web", description: "Formulario bilingüe para captar consultas, suscripciones y solicitudes comerciales.", url: "https://form.doorandoor.com" },
+];
 ---
 
-<section id="customers" class="py-28">
-  <div class="container mx-auto px-8">
-    <h2
-      class="text-2xl lg:text-4xl text-white font-bold text-center mb-12 lg:mb-20"
-    >
-      Clientes satisfechos
-    </h2>
-    <div class="space-y-20">
-      <article class="grid gap-12 md:gap-0 md:grid-cols-2 items-center">
-        <div class="text-center md:text-left">
-          <h3
-            class="text-blue-500 text-center md:text-left text-3xl font-bold mb-4"
-          >
-            Valkyria
-          </h3>
-          <p
-            class="text-lg text-white text-center md:text-left font-medium mb-12 text-balance"
-            style="text-;"
-          >
-            Este proyecto fué migrado y optimizado con el objetivo de maximizar
-            su
-            <span class="gradient-text">posicionamiento SEO</span>, <span
-              class="gradient-text">mejorar su rendimiento</span
-            > y ofrecer una <span class="gradient-text"
-              >experiencia de usuario
-            </span>más fluida, rápida e intuitiva.
-          </p>
-          <Button url="https://valkyria.pe/" target="_blank"> Visitar </Button>
-        </div>
-        <picture class="shrink-0">
-          <img
-            src={Valkyria.src}
-            alt="Valkyria"
-            loading="lazy"
-            width="600"
-            height="450"
-            class="aspect-[4/3] mr-auto rounded-2xl"
-          />
-        </picture>
-      </article>
-      <article class="grid gap-12 md:gap-0 md:grid-cols-2 items-center">
-        <picture class="shrink-0 order-2 md:order-0">
-          <img
-            src={Doorandoor.src}
-            alt="Doorandoor"
-            loading="lazy"
-            width="600"
-            height="450"
-            class="mr-auto aspect-[4/3] rounded-2xl"
-          />
-        </picture>
-        <div class="text-center md:text-left">
-          <h3
-            class="text-blue-500 text-center md:text-left text-3xl font-bold mb-4"
-          >
-            Doorandoor
-          </h3>
-          <p
-            class="text-lg text-white font-medium mb-12 text-balance"
-            style="text-;"
-          >
-            El e-commerce de Doorandoor se encuentra actualmente en desarrollo,
-            sin embargo, se ha implementado un formulario de contacto que <span
-              class="gradient-text"
-              >envía por correo
-            </span> un cupón de descuento para la primera compra.
-          </p>
-          <Button url="https://form.doorandoor.com/" target="_blank">
-            Visitar
-          </Button>
-        </div>
-      </article>
+<section id="projects" class="section">
+  <div class="section__inner">
+    <div class="section__heading project-section__heading">
+      <h2>Clientes satisfechos</h2>
+      <p>Productos, plataformas y sitios construidos para resolver necesidades comerciales concretas.</p>
+    </div>
+    <div class="proof-grid">
+      {projects.map((project) => (
+        <article class="proof-card">
+          <picture class="proof-card__media">
+            <img src={project.image.src} alt={project.alt} loading="lazy" width="700" height="420" />
+          </picture>
+          <div class="proof-card__body">
+            <div class="signal-label signal-label--type"><b>{project.type}</b></div>
+            <h3>{project.name}</h3>
+            <p>{project.description}</p>
+            {project.url && <div class="project-card__actions"><Button url={project.url} target="_blank">Visitar</Button></div>}
+          </div>
+        </article>
+      ))}
     </div>
   </div>
 </section>

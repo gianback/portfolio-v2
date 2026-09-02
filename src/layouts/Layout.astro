@@ -1,16 +1,12 @@
 ---
 import Header from "@components/Header.astro";
-import Avatar from "@assets/avatar.png";
-
-const { origin } = Astro.url;
-console.log(origin);
 ---
 
 <!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <title>Gian Franco Peralta Bravo</title>
     <meta
@@ -22,20 +18,15 @@ console.log(origin);
       property="og:url"
       content="https://www.linkedin.com/in/gianfrancoperalta/"
     />
-    <meta property="og:image" content={Avatar.src} />
     <meta
       property="og:description"
-      content="Desarrollador web con
-      más de 3 años de experiencia en la creación de soluciones personalizadas
-      para una variedad de clientes."
+      content="Desarrollador web con más de 3 años de experiencia en la creación de soluciones personalizadas para una variedad de clientes."
     />
     <meta property="og:locale" content="es_PE" />
     <meta
       property="og:site_name"
       content="Portafolio de Gian Franco Peralta Bravo"
     />
-
-    <!-- Etiquetas adicionales para Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -43,12 +34,18 @@ console.log(origin);
     />
     <meta
       name="twitter:description"
-      content="Desarrollador web con
-      más de 3 años de experiencia en la creación de soluciones personalizadas
-      para una variedad de clientes."
+      content="Desarrollador web con más de 3 años de experiencia en la creación de soluciones personalizadas para una variedad de clientes."
     />
   </head>
   <body>
+    <!--
+      THESIS: A typographic index presents Gian as a professional body of work, with evidence carrying the experience instead of a portrait or dashboard.
+      OWN-WORLD: Warm paper, black ink, technical blue, strict editorial rules, oversized naming, and real project imagery arranged as catalog plates.
+      STORY: Visitors meet Gian through his name and promise, inspect a unified sequence of delivered projects, scan the stack, then open a direct contact workflow.
+      FIRST VIEWPORT: A fixed vertical index frames an oversized name, concise profile, direct actions, and a clear invitation into the work without personal imagery.
+      FORM: Chosen direction Typographic Index, seed f41e5b77, raised with denser evidence and immediate, unambiguous interaction states.
+      FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+    -->
     <Header />
     <slot />
   </body>
